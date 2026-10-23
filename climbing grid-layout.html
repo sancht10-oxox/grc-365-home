@@ -1,0 +1,121 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Grid Layout</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } body {
+        background: whitesmoke;
+    } #page {
+        width: 928px;
+        height: auto;
+        background: white;
+        border: 1px solid dimgray;
+        box-shadow: 2px 3px 6px gray;
+        margin: 0 auto;
+    } main {
+        width: 768px;
+        height: 768px;
+        margin: 36px auto;
+        // border: 1px dashed gray;
+        display: grid;
+        grid-gap: 1px;
+        grid-template: repeat(3,256px) / repeat(2,384px);
+    } header img {
+        width: 100%;
+    } header h1 {
+        font: 48pt/1.4em 'Carter One', sans-serif;
+        text-align: center;
+        margin-top: 24px;
+        text-shadow: 2px 3px 6px slategray;
+    } main img {
+        width: 384px;
+    } main img:nth-child(1) {
+        grid-area: 1/1/2/2;
+    } main img:nth-child(2) {
+        grid-area: 2/1/3/2;
+    } main img:nth-child(3) {
+        grid-area: 3/1/4/2;
+    } main img:nth-child(4) {
+        grid-area: 1/2/2/4;
+    } main p {
+        font: 14pt/1.4em Georgia, serif;
+        margin-bottom: 12px;
+    } a li {
+        color: black;
+        text-decoration: none;
+    } a li:hover {
+        background: lightgray;
+    } li:last-child {
+        border-left: 1px solid white;
+    } ul li ul li {
+        visibility: hidden;
+        width: 100%;
+        float: none;
+    } ul li:hover li {
+        visibility: visible;
+    } ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 14pt/2.0em Roboto;
+        list-style: none;
+		float:inherit;
+        height: 40px;
+        height: 40px;
+        text-align: center;
+        background: rgba(169,225,245,0.80);
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } li:hover, a li:hover {
+        background: rgba(169,225,245,0.50);
+	} a {
+        text-decoration: none;
+    } footer {
+        width: 80%;
+        height: auto;
+        min-height: 100px;
+        margin: 0 auto 48px auto;
+        // border: 1px dashed dimgray;
+    } footer p {
+        font: 14pt/1.4em Georgia, serif;
+		text-align-last: center;
+    } footer h2 {
+        font: bold 14pt/1.4em Georgia, serif;
+        text-align: center;
+    }
+</style>
+</head>
+
+<body>
+    <div id="page">
+        <header>
+            <img src="o1559kip one.png"/>
+               <ul>
+            <a href="Climbing1grid.html"><li>Home</li></a>
+			<a href="climbing grid-layout.html"><li>Bouldering Photos</li></a>
+			<li>My Summer Climbing Experience</li>
+	</ul>
+           <h1>Summer Climbing</h1>
+        </header>
+        <main>
+            <img style="height: 100%;" src="yns-plt-NY1D4Zni7fc-unsplash.jpg"/>
+            <img src="lukas k.jpg" />
+            <img src="jonathan j.jpg" />
+            <img style="height: 300.8%;" src="se tsuchiya.jpg" />
+        </main>
+        <footer>
+            <h2>Bouldering Photos</h2>
+            <p> (Images courtesy of <a href=https://unsplash.com/" target="_blank">unsplash.com</a>)</p>
+        </footer>
+
+    </div>
+</body>
+</html>
