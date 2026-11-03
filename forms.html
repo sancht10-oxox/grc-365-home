@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Forms</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Cherry+Bomb+One&family=Noto+Sans+Gothic&family=Noto+Sans+Kharoshthi&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">	
+<style>
+    @font-face {
+        font-family: Candara;
+        src: url("../../Tutorial 7 Forms/Tutorial 7 Forms/Candara.ttf");
+    } h1 {
+        text-align: center;
+        font-weight: normal;
+    } form {
+        width: 600px;
+        min-height: 600px;
+        padding: 24px;
+        background: snow;
+        margin: 50px auto;
+        border: 1px solid slategray;
+        box-shadow: 2px 3px 6px slategray;
+        border-radius: 18px;
+        font: 14pt/1.2em Noto Sans Kharoshthi, sans-serif;
+    } fieldset {
+        margin-top: 18px;
+    } #personal input, #submit {
+        width: 100%;
+        height: 24px;
+        margin-bottom: 12px;
+ } #banner {
+     width: 1240.5px;
+	 align-content: center;
+	} img.float-center {
+        width: 40px; 
+        float: center;
+        margin: 0 20px 0 0;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+	   } ul {
+        width: 100%;
+        margin-top: -4px;
+		margin-left: -40px   
+    } li {
+		width:25%;
+		height: 35px;
+        font: 13pt/2.0em Roboto;
+        list-style: none;
+		float:left;
+		align-content: center;
+		text-align: center;
+        background: lightblue;
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } li:hover, a li:hover {
+        background: rgba(169,225,245,0.50);	
+	}input[type="text"]{
+		width: 98%;
+		font: 12pt/1.4em Roboto;
+	}select{
+		width:50%;
+		font: 12pt/1.4em Roboto;
+		padding: 2px 4px;
+	}textarea{
+		width: 98%;
+	}input[type="submit"]{
+		width: 100px;
+		height: 40px;
+		background: lightblue;
+		display: block;
+		margin: 0 auto;
+	}
+</style>
+</head>
+
+<body>
+ <div id="page">
+  <img id="banner" src="o1559kip one.png" />
+	  <ul>
+             <a href="Climbing1grid.html"><li>Home</li></a>
+			<a href="climbing grid-layout.html"><li>Bouldering Photos</li></a>
+			<a href="climbing2grid.html"><li>My Summer Climbing Experience</li>
+			</a>
+			<li>Contact Me</li>
+			</a>
+        </ul>
+ <form action="https://formsubmit.co/sancht10@unlv.nevada.edu" method="post">
+    <h1>Contact Me</h1>
+	<input type="text" name="first-name"/><br/>
+	<label>First Name</label><br/>
+	<input type="text" name="last-name"/><br/>
+	<label>Second Name</label><br/>	
+	<input type="text" name="email"/><br/>
+	<label>Email</label><br/>
+			
+	<fieldset>
+	<legend>Climbing Experience</legend>	
+	<input type="radio" name="os" /><label>Beginner (Less than 6 months)</label><br/>	
+	<input type="radio" name="os" /><label>Intermediate (6 months to 1 year)</label><br/>
+	<input type="radio" name="os" /><label>Advanced (More than 1 year)</label><br/>		
+	</fieldset>
+		
+	<fieldset>
+	<legend>Climbing Topic</legend>	
+	<input type="checkbox"><label>Skills and Techniques</label><br/>
+	<input type="checkbox"><label>Gear and Equipment</label><br/>
+	<input type="checkbox"><label>Training, and Injury Prevention</label><br/>
+	<input type="checkbox"><label>Climbing Culture and Community</label><br/>	
+	</fieldset><br/>	
+	
+	<label>What is your timeframe for meeting?</label><br/>	
+	<select>
+		<option>Within the next 36 hours</option>
+		<option>This week</option>
+		<option>This month</option>
+		<option>This year</option>
+		<option>Not Sure</option>
+	</select>	
+	<br/><br/>
+	
+	<label>Comments</label><br/>
+	<textarea>
+	</textarea><br/><br/>
+		
+	<input type="submit" value="Submit" />	
+   </form>
+</div> 
+</body>
+</html>
