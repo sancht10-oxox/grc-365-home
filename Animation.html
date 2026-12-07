@@ -1,0 +1,122 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Animation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=Carter+One&family=Cherry+Bomb+One&family=Italianno&family=Jim+Nightshade&family=MedievalSharp&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nanum+Gothic&family=Noto+Sans+Gothic&family=Noto+Sans+Kharoshthi&family=Roboto:ital,wght@0,100..900;1,100..900&family=Skranji:wght@400;700&display=swap" rel="stylesheet">	
+<style>
+    @font-face {
+        font-family: "Montserrat";
+        src: url("Montserrat-VariableFont_wght.ttf");
+    } @font-face {
+        font-family:"SktanjiBold";
+        src: url("Skranji-Bold.ttf");
+	 } @font-face {
+        font-family: "Skranji";
+        src: url("Skranji-Regular.ttf"); 
+	} body {
+	background:#00203f;
+    } #page {
+      width: 928px;
+        height: 1348px;
+        margin: 0 auto;
+        background: #d9eafe;
+        border: 5px solid #8e2cfa;
+        box-shadow: 2px 3px 6px black;
+        padding: 1px;
+	  } h1 {
+		font-family:"Skranji";
+		font-weight: bold; 
+        text-align: center;
+        font-size: 57px;
+        filter: drop-shadow(3px 2px 0px #00203f);
+        margin-top: 60px;
+        background: linear-gradient(to right, #8e2cfa,#db375d);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent	  
+    } p, ul {
+        font-family: "Montserrat";
+        font-size: 16pt;
+		color: #00203f;
+        line-height: 1.4em;
+        width: 760px;
+        margin: 12px auto;
+    } ul {
+        margin-top: -14px;
+   } span.dropcap {
+	   font-family: "Montserrat";
+	   font-weight: bold;
+	   font-size: 48pt;
+	   color:#8e2cfa;
+       float: left;
+       margin: 0 1px -1px 0;
+       text-shadow: 2px 3px 0 #00203f;
+       padding: 5px;
+       letter-spacing: 5pt;
+	} .leftside-image {
+        width: 400px;
+		position: relative;	
+        left: 50px;
+		top: -20px;
+        shape-outside: url("rock_climbing_woman wall.png");
+        shape-margin: 36px;
+		} .rightside-image {
+        width: 300px;
+		position: relative;	
+        right: -160px;
+		top: -20px;
+        shape-outside: url("rock_climbing_woman wall.png");
+        shape-margin: 36px;		
+	}#climber{
+	width: 400px;
+        position: relative;
+        z-index: 1;
+        top: -20vh;
+        left: 4vw;
+        animation-name: rise;
+        animation-duration: 10s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+        animation-delay: 1s;
+	} @keyframes rise {
+        0% {top: 80vh; transform: rotate(0deg);}
+        80% {transform: rotate(0deg);}
+        90% {transform: rotate(7.5deg);}
+        95% {transform: rotate(-7.5deg);}
+        98% {transform: rotate(0deg);}
+        100% {top: -175.8vh;}	
+		
+	}
+}
+</style>
+</head>
+
+<body>
+<div id="page">
+<h1>About</h1>
+	
+<img class="leftside-image" src="rock_climbing_woman wall.png" />
+<img class="rightside-image" src="rock_climbing_woman2.png" />	
+<p><span class="dropcap">R</span>ock climbing is a sport that involves climbing up on natural rock walls and fake walls. 
+This sport can be practiced outdoors and indoors. The directions on the walls is called routes and there's a variety in
+height, style and difficulty.</p>
+<p>Three types of techniques that are often used is footwork, balance, and movement efficiency. There is a different 
+styles of climbing, such as bouldering, top-roping, sport-climbing, lead-climbing, and much more. </p>
+<p>This is a fun activity if you want to grow your strength and flexibility. For me, I like climbing because it helps with
+my fear of heights. Certain types of climbing allows me to feel comfortable with the variety of distance between the floor and 
+the top of the wall.</p>
+<p>Another great benefit with climbing is the community. The climbing community is filled with the most supportive and 
+genuine people I have ever met. Even during competitions, it's only good sportsmanship and love. Learning from each other
+is one of the reasons people continue to climb.</p>	
+
+<footer>
+	<p style="font: 16pt/1.4em;color: #00203f; margin-top: 50px; text-align: center">Image from Irasutoya/Edits by Me with Photoshop </p>
+</footer>	
+	
+	 <img id="climber" src="rock_climbing_woman1.png" />
+
+</div>	
+</body>
+</html>
