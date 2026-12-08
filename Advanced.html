@@ -1,0 +1,224 @@
+<!doctype html>
+<html>
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WHLVTBL9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>	
+<meta charset="UTF-8">
+<title>Assignment 12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=Carter+One&family=Cherry+Bomb+One&family=Italianno&family=Jim+Nightshade&family=MedievalSharp&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nanum+Gothic&family=Noto+Sans+Gothic&family=Noto+Sans+Kharoshthi&family=Roboto:ital,wght@0,100..900;1,100..900&family=Skranji:wght@400;700&display=swap" rel="stylesheet">
+<script
+  src="https://code.jquery.com/jquery-4.0.0.min.js"
+  integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao="
+  crossorigin="anonymous">
+</script>
+<script>
+$(document).ready(function() {
+  $('.menu-item').hover(
+    function() {
+      $(this).find('.dropdown').stop(true, true).slideDown(300);
+    }, 
+    function() {
+      $(this).find('.dropdown').stop(true, true).slideUp(300);
+    }
+  );
+});	
+</script>		
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+		} @font-face {
+        font-family: "Carter One";
+        src: url("../Tutorial 11 JavaScript/Carter_One/CarterOne-Regular.ttf");
+		} @font-face {
+        font-family: "Roboto";
+        src: url("../Tutorial 11 JavaScript/Roboto/Roboto-VariableFont_wdth,wght.ttf");
+		} @font-face {
+        font-family: "ITRoboto";
+        src: url("../Tutorial 11 JavaScript/Roboto/Roboto-Italic-VariableFont_wdth,wght.ttf");
+		} @font-face {
+        font-family: "Montserrat";
+        src: url(Montserrat/Montserrat-VariableFont_wght.ttf");	
+    } body {
+        background: #17184b;
+    } #page {
+        width: 1024px;
+        height: 1525px;
+        background: #f0eee9;
+        border: 8px solid #d8e63c;
+        box-shadow: 2px 3px 6px black;
+        margin: 24px auto;
+    } #banner {
+        width: 1024px;
+    } h1 {
+        font: 48pt/1.0em Carter One, sans-serif;
+        text-align: center;
+        margin: 10px 0px 0px 0px;
+        color: #273287;
+        filter: drop-shadow(3px 2px 0px #17184b);
+		padding: 30px 0px 30px 0px
+    } p.UNLV {
+        font: 14pt/1.4em Montserrat;
+		color: #17184b;
+        width: 760px;
+        margin: 30px auto;
+		text-align: left;
+        padding-bottom: 50px;
+	  } p.Info {
+        font: bold 14pt/1.4em "Montserrat";  
+		color: #17184b;
+        width: 760px;
+        margin: 60px auto;
+		margin-top: -50px;
+		text-align: center;  
+	  } p.Note {
+        font: bold 10pt/1.0em "Montserrat";  
+		color: #17184b;
+	    background: #d8e63c; 
+        width: 760px;
+        margin: 1px auto;
+		text-align: center;  
+        padding: 10px 0px 10px 0px;	  
+    } img.float-left {
+        width: 392px;
+        float: left;
+        margin: 0 30px 0 0;
+        box-shadow: 2px 3px 6px #17184b;
+		padding-top: auto;
+	} div{
+		font: 14pt/1.4em "Montserrat";  
+		color: #17184b;
+        width: 760px;
+        margin: 10px auto;
+		text-align: center;  
+        padding-bottom: 10px;
+    } ul {
+        width: 100%;
+		color: #17184b;
+        margin-top: -4px;
+  }.nav-menu {
+  list-style: none;
+  padding: 10px 0px 10px 0;
+  margin: -10px 0px 0px 0px;
+  background-color: #d3dde7;
+  display: flex;   
+  font: bold 15pt/1.4em "Montserrat" sans-serif;
+  text-align: center;
+}.menu-item {
+  width: 500px;	
+  position: relative;
+}.menu-item a {
+  display: block;
+  color: #17184b;
+  padding: -10px 5px 5px 10px;
+  color: #17184B;
+  text-decoration: none;
+}.menu-item a:hover {
+  color:#3948BE;
+}.dropdown {
+  display:none;
+  position: absolute;
+  top: 100%;
+  left: 0px;
+  background-color: #d3dde7;
+  list-style: none;
+  padding: 0px 0px 0px 20px;
+  margin: 0px 0px 0px 0px;
+  min-width: 80px;
+  box-shadow: 5px 10px 10px #5c6b8a;
+  z-index: 1;
+}.dropdown li a {
+  color: #17184b;
+}.dropdown li a:hover {	
+ color:#3948BE;
+		} li {
+		width: 0px;
+		height: 35px;
+        font: bold  12pt/1.0em "Montserrat";
+		color: #17184b;
+        list-style: none;
+		float:left;
+	    margin: 0px auto;
+		padding-top: 20px;
+		text-align: center;
+        background: #d3dde7;
+    } a li {
+        color: #17184b ;
+    } a {
+        text-decoration: none;
+	} details {
+		font: 14pt/1.5em "Montserrat";
+		color: #17184b;
+		margin: 25px 0 10px 0;
+		padding: 0px 50px 1px 50px;
+	} .image-container{
+		width: 930px;
+        margin: 0px auto 36px auto;
+        grid-template: 50px 1fr / repeat(3,310px);
+        background: #D3DDe7;
+	}video, iframe{
+		width:640px;
+		height: 360px;
+		display: block;
+		margin: 10px auto;
+		border: 5px solid #d8e63c;
+		box-shadow: 2px 3px 6px #273287;
+	}
+</style>
+</head>
+
+<body>
+    <div id="page">
+        <img id="banner" src="../Tutorial 11 JavaScript/o1559kip one.png" />
+		<nav class="navbar">
+  <ul class="nav-menu">
+    <li class="menu-item">
+      <a href="#">Home ▼</a>
+      <ul class="dropdown">
+        <li><a href="#">Test</a></li>
+      </ul>
+	  </li> 
+			<li class="menu-item"><a href="../Tutorial 6b Grid/Tutorial 6b Grid/climbing grid-layout.html">Bouldering Photos</a></li>
+			<li class="menu-item"><a href="../Tutorial 6b Grid/Tutorial 6b Grid/climbing2grid.html">My Climbing Experience</a></li>
+            <li class="menu-item"><a href="../Tutorial 6b Grid/Tutorial 6b Grid/forms.html">Contact Me</a></li>
+		</ul>
+		</nav>	
+      <h1>Summer Climbing</h1>
+		 
+		<p class="Note">*Also scroll down to the video section to see my JavaScript writing too! Thank you!*</p>	
+        <p class="UNLV"> <img class="float-left" src="../Tutorial 11 JavaScript/Teresa.jpeg" />UNLV Student Recreation and Wellness has many services and events for all students and community members.
+			They have many programs, including the Outdoor Adventures program. This program hosts outdoor trips, activites and their bike shop.
+			There is one thing OA is known for is its climbing walls. Right now, SRWC has one of the tallest rock walls in the Nevada area 
+			(roughly 43 feet high). The program hosts many events and activities at their walls. Building community among beginners and professionals alike.</p>
+		
+<footer>
+	<p class="Info">More information can be found on their <a href="https://www.unlv.edu/campusrec/outdoor-adventures/climbing-facilities">website</a>. </p>
+</footer>
+		
+ <div class="image-container">
+   <button onClick="toggleAllDetails()"></button>
+    <figure>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/vea5leHve0k?si=QATT4l5Gz1H2UiPN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <details>
+   <summary>Introduction Video Captions</summary>
+    This video is part of my Assignment 2 • Video. 
+	It’s about recording, editing, and embedding a video on my website. 
+	I will add more videos to my capstone project.
+    </details>
+    </figure>
+	 
+</div>
+</div>			
+		
+<!--
+ <video controls poster="Teresa_Still_Image.png">
+			<source src="Assignment 2.mp4"  />
+		</video> -->
+</body>
+</html>
